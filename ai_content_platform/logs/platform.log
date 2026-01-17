@@ -1,0 +1,705 @@
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - AI Модератор инициализирован
+2026-01-17 09:56:44 - modules.ai_scheduler - INFO - AI Планировщик инициализирован
+2026-01-17 09:56:44 - __main__ - INFO - Начало обработки 3 постов
+2026-01-17 09:56:44 - __main__ - INFO - Модерация: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Начало модерации контента: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.74
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Контент добавлен в историю: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:44 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:56:44 - __main__ - INFO - Модерация: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Начало модерации контента: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ❌ Failed, Score: 0.53
+2026-01-17 09:56:44 - __main__ - WARNING - ❌ Контент отклонен
+2026-01-17 09:56:44 - __main__ - INFO - Модерация: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Начало модерации контента: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.73
+2026-01-17 09:56:45 - modules.ai_moderator - INFO - Контент добавлен в историю: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:45 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:56:45 - __main__ - INFO - Планирование 2 одобренных постов
+2026-01-17 09:56:47 - modules.ai_scheduler - INFO - Создание расписания для 2 постов
+2026-01-17 09:56:47 - modules.ai_scheduler - ERROR - Ошибка получения оптимального времени: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:47 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:47 - modules.ai_scheduler - INFO - Запланирован пост '☕ Новый сорт кофе из Эфиопии' на 2026-01-18 09:00 для платформ: vk
+2026-01-17 09:56:47 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:47 - modules.ai_scheduler - INFO - Запланирован пост '🍰 Домашние десерты каждый день' на 2026-01-19 13:00 для платформ: vk
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - AI Модератор инициализирован
+2026-01-17 09:56:50 - modules.ai_scheduler - INFO - AI Планировщик инициализирован
+2026-01-17 09:56:50 - __main__ - INFO - Начало обработки 3 постов
+2026-01-17 09:56:50 - __main__ - INFO - Модерация: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Начало модерации контента: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.74
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Контент добавлен в историю: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:56:50 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:56:50 - __main__ - INFO - Модерация: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Начало модерации контента: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Модерация завершена. Результат: ❌ Failed, Score: 0.53
+2026-01-17 09:56:50 - __main__ - WARNING - ❌ Контент отклонен
+2026-01-17 09:56:50 - __main__ - INFO - Модерация: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Начало модерации контента: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.73
+2026-01-17 09:56:50 - modules.ai_moderator - INFO - Контент добавлен в историю: 🍰 Домашние десерты каждый день
+2026-01-17 09:56:50 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:56:50 - __main__ - INFO - Планирование 2 одобренных постов
+2026-01-17 09:56:50 - modules.ai_scheduler - INFO - Создание расписания для 2 постов
+2026-01-17 09:56:50 - modules.ai_scheduler - ERROR - Ошибка получения оптимального времени: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:51 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:51 - modules.ai_scheduler - INFO - Запланирован пост '☕ Новый сорт кофе из Эфиопии' на 2026-01-18 09:00 для платформ: vk
+2026-01-17 09:56:51 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:56:51 - modules.ai_scheduler - INFO - Запланирован пост '🍰 Домашние десерты каждый день' на 2026-01-19 13:00 для платформ: vk
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - AI Модератор инициализирован
+2026-01-17 09:57:05 - modules.ai_scheduler - INFO - AI Планировщик инициализирован
+2026-01-17 09:57:05 - __main__ - INFO - Начало обработки 3 постов
+2026-01-17 09:57:05 - __main__ - INFO - Модерация: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Начало модерации контента: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.74
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Контент добавлен в историю: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 09:57:05 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:57:05 - __main__ - INFO - Модерация: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Начало модерации контента: 🎉 Дешевая акция на все позиции!
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Модерация завершена. Результат: ❌ Failed, Score: 0.53
+2026-01-17 09:57:05 - __main__ - WARNING - ❌ Контент отклонен
+2026-01-17 09:57:05 - __main__ - INFO - Модерация: 🍰 Домашние десерты каждый день
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Начало модерации контента: 🍰 Домашние десерты каждый день
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.73
+2026-01-17 09:57:05 - modules.ai_moderator - INFO - Контент добавлен в историю: 🍰 Домашние десерты каждый день
+2026-01-17 09:57:05 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 09:57:05 - __main__ - INFO - Планирование 2 одобренных постов
+2026-01-17 09:57:05 - modules.ai_scheduler - INFO - Создание расписания для 2 постов
+2026-01-17 09:57:05 - modules.ai_scheduler - ERROR - Ошибка получения оптимального времени: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_scheduler - INFO - Запланирован пост '☕ Новый сорт кофе из Эфиопии' на 2026-01-18 09:00 для платформ: vk
+2026-01-17 09:57:05 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 09:57:05 - modules.ai_scheduler - INFO - Запланирован пост '🍰 Домашние десерты каждый день' на 2026-01-19 13:00 для платформ: vk
+2026-01-17 10:03:06 - modules.ai_moderator - INFO - AI Модератор инициализирован
+2026-01-17 10:03:06 - modules.ai_scheduler - INFO - AI Планировщик инициализирован
+2026-01-17 10:03:06 - __main__ - INFO - Начало обработки 3 постов
+2026-01-17 10:03:06 - __main__ - INFO - Модерация: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:03:06 - modules.ai_moderator - INFO - Начало модерации контента: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:03:06 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:06 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:06 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:06 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.74
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Контент добавлен в историю: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:03:07 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 10:03:07 - __main__ - INFO - Модерация: 🎉 Дешевая акция на все позиции!
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Начало модерации контента: 🎉 Дешевая акция на все позиции!
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Модерация завершена. Результат: ❌ Failed, Score: 0.53
+2026-01-17 10:03:07 - __main__ - WARNING - ❌ Контент отклонен
+2026-01-17 10:03:07 - __main__ - INFO - Модерация: 🍰 Домашние десерты каждый день
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Начало модерации контента: 🍰 Домашние десерты каждый день
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.73
+2026-01-17 10:03:07 - modules.ai_moderator - INFO - Контент добавлен в историю: 🍰 Домашние десерты каждый день
+2026-01-17 10:03:07 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 10:03:07 - __main__ - INFO - Планирование 2 одобренных постов
+2026-01-17 10:03:07 - modules.ai_scheduler - INFO - Создание расписания для 2 постов
+2026-01-17 10:03:07 - modules.ai_scheduler - ERROR - Ошибка получения оптимального времени: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_scheduler - INFO - Запланирован пост '☕ Новый сорт кофе из Эфиопии' на 2026-01-18 09:00 для платформ: vk
+2026-01-17 10:03:07 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:03:07 - modules.ai_scheduler - INFO - Запланирован пост '🍰 Домашние десерты каждый день' на 2026-01-19 13:00 для платформ: vk
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - AI Модератор инициализирован
+2026-01-17 10:06:44 - modules.ai_scheduler - INFO - AI Планировщик инициализирован
+2026-01-17 10:06:44 - __main__ - INFO - Начало обработки 3 постов
+2026-01-17 10:06:44 - __main__ - INFO - Модерация: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Начало модерации контента: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.74
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Контент добавлен в историю: ☕ Новый сорт кофе из Эфиопии
+2026-01-17 10:06:44 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 10:06:44 - __main__ - INFO - Модерация: 🎉 Дешевая акция на все позиции!
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Начало модерации контента: 🎉 Дешевая акция на все позиции!
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ❌ Failed, Score: 0.53
+2026-01-17 10:06:44 - __main__ - WARNING - ❌ Контент отклонен
+2026-01-17 10:06:44 - __main__ - INFO - Модерация: 🍰 Домашние десерты каждый день
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Начало модерации контента: 🍰 Домашние десерты каждый день
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки релевантности темы: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка проверки соответствия бренду: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - ERROR - Ошибка AI проверки качества: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:44 - modules.ai_moderator - INFO - Модерация завершена. Результат: ✅ Passed, Score: 0.73
+2026-01-17 10:06:45 - modules.ai_moderator - INFO - Контент добавлен в историю: 🍰 Домашние десерты каждый день
+2026-01-17 10:06:45 - __main__ - INFO - ✅ Контент одобрен
+2026-01-17 10:06:45 - __main__ - INFO - Планирование 2 одобренных постов
+2026-01-17 10:06:45 - modules.ai_scheduler - INFO - Создание расписания для 2 постов
+2026-01-17 10:06:45 - modules.ai_scheduler - ERROR - Ошибка получения оптимального времени: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:45 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:45 - modules.ai_scheduler - INFO - Запланирован пост '☕ Новый сорт кофе из Эфиопии' на 2026-01-18 09:00 для платформ: vk
+2026-01-17 10:06:45 - modules.ai_scheduler - ERROR - Ошибка выбора платформ: 
+
+You tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.
+
+You can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. 
+
+Alternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`
+
+A detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742
+
+2026-01-17 10:06:45 - modules.ai_scheduler - INFO - Запланирован пост '🍰 Домашние десерты каждый день' на 2026-01-19 13:00 для платформ: vk
